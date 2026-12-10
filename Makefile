@@ -1,5 +1,5 @@
 PYTHON = python
-.PHONY: help now train run test clean setup install look-git
+.PHONY: help now train run test clean setup install look-git flowit listme
 
 help:
 	@echo "Commands available are:"
@@ -10,7 +10,9 @@ help:
 	@echo "  run     -> Run predictions"
 	@echo "  test    -> Run pytest on predict.py and train.py"
 	@echo "  clean   -> Clean up all __pycache__ and pytest caches"
-
+	@echo " listme   -> shows content of flowchart.txt in structure folder" 
+	@echo " flowit   -> to update to flowchart.txt "
+	@echo " look-git -> Runs git log , showing author, timestamp and hash of commits."
 now:
 	@echo "Test passed. Make File works."
 
@@ -18,8 +20,7 @@ setup:
 	pip install -r requirements.txt
 
 install:
-	@if "$(pkg)"=="" (echo Usage: make install pkg=name && exit /b 1)
-	pip install $(pkg) && pip freeze > requirements.txt
+	@pip install $(pkg) && pip freeze > requirements.txt
 
 train:
 	$(PYTHON) train.py
@@ -35,3 +36,6 @@ test:
 
 clean:
 	@for /d /r . %%d in (__pycache__ .pytest_cache) do @if exist "%%d" rd /s /q "%%d"
+
+flowit:
+	python automation/flowIt.py

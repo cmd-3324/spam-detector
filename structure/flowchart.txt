@@ -1,4 +1,6 @@
-📁
+📁 
+├── 📁 automation
+│   └── 🐍 flowIt.py
 ├── 📁 data
 │   └── 📁 raw
 │       └── 🗜️ sms+spam+collection.zip
@@ -8,7 +10,7 @@
 │       ├── 🐍 predict.py
 │       └── 🐍 train.py
 ├── 📁 structure
-│   └── 📁 flowchart.txt
+│   └── 📝 flowchart.txt
 ├── 📁 tests
 ├── 📄 Makefile
 ├── ⚙️ pyproject.toml
