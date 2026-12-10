@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.egg-info
+.ruff_cache
+.mypy_cache
+.pytest_cache
+.coverage
+htmlcov/
+# Virtual environments
+.venv
+.vscode/
+.idea/
+.claude/
+CLAUDE.md
+AGENTS.md
+infra/sdks/sms+spam+collection.zip
+data/raw/*.zip
+models/*.joblib
