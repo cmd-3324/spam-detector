@@ -28,7 +28,7 @@ run:
 	$(PYTHON) predict.py
 
 look-git:
-	git log --pretty=format:"%h %ai %an"
+	@git log --pretty=format:"%h %ai %an"
 
 test:
 	pytest predict.py train.py

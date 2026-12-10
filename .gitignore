@@ -17,3 +17,4 @@ AGENTS.md
 infra/sdks/sms+spam+collection.zip
 data/raw/*.zip
 models/*.joblib
+automation/

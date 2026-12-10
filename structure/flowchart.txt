@@ -1,0 +1,16 @@
+📁
+├── 📁 data
+│   └── 📁 raw
+│       └── 🗜️ sms+spam+collection.zip
+├── 📁 models
+├── 📁 src
+│   └── 📁 spam_detector
+│       ├── 🐍 predict.py
+│       └── 🐍 train.py
+├── 📁 structure
+│   └── 📁 flowchart.txt
+├── 📁 tests
+├── 📄 Makefile
+├── ⚙️ pyproject.toml
+├── 📘 README.md
+└── 📝 requirements.txt
