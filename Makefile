@@ -1,5 +1,5 @@
 PYTHON = python
-.PHONY: help now train run test clean setup install look-git flowit listme
+.PHONY: help now train run test clean setup install look-git flowit listme fme
 
 help:
 	@echo "Commands available are:"
@@ -10,11 +10,15 @@ help:
 	@echo "  run     -> Run predictions"
 	@echo "  test    -> Run pytest on predict.py and train.py"
 	@echo "  clean   -> Clean up all __pycache__ and pytest caches"
-	@echo " listme   -> shows content of flowchart.txt in structure folder" 
+	@echo " listme   -> shows content of flowchart.txt in structure folder"
 	@echo " flowit   -> to update to flowchart.txt "
 	@echo " look-git -> Runs git log , showing author, timestamp and hash of commits."
+	@echo " fme      -> cd to source code."
 now:
 	@echo "Test passed. Make File works."
+
+fme:
+	cd src/spam_detector/
 
 setup:
 	pip install -r requirements.txt
@@ -39,3 +43,6 @@ clean:
 
 flowit:
 	python automation/flowIt.py
+
+listme:
+	@cat structure/flowchart.txt
