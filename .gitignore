@@ -7,14 +7,29 @@ __pycache__/
 .pytest_cache
 .coverage
 htmlcov/
+
 # Virtual environments
-.venv
+.venv/
+venv/
+infra/venv/
+
+# IDE / agent
 .vscode/
 .idea/
 .claude/
 CLAUDE.md
 AGENTS.md
+.cursor/
+
+# Secrets / local env
+.env
+.env.*
+
+# Pulumi
+.pulumi/
+
+# Data archives / trained artifacts
 infra/sdks/sms+spam+collection.zip
 data/raw/*.zip
 models/*.joblib
-
+models/*.pkl
