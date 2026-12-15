@@ -30,11 +30,8 @@ AGENTS.md
 infra/
 .pulumi/
 
-# Data — do not stage local leftover datasets or zip dumps.
-# SMSSpamCollection stays tracked where it is already committed.
-data/raw/iris/
-data/raw/student+performance/
-data/raw/*.zip
+# Data — never track; keep datasets local only
+data/
 
 # Trained artifacts
 models/*.joblib
