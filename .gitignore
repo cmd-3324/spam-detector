@@ -11,7 +11,6 @@ htmlcov/
 # Virtual environments
 .venv/
 venv/
-infra/venv/
 
 # IDE / agent
 .vscode/
@@ -25,11 +24,18 @@ AGENTS.md
 .env
 .env.*
 
-# Pulumi
+# Pulumi — infra/ is tracked only on branch pulumiGame.
+# Ignoring the folder keeps it from being staged on dev/main;
+# already-tracked files on pulumiGame stay tracked.
+infra/
 .pulumi/
 
-# Data archives / trained artifacts
-infra/sdks/sms+spam+collection.zip
+# Data — do not stage local leftover datasets or zip dumps.
+# SMSSpamCollection stays tracked where it is already committed.
+data/raw/iris/
+data/raw/student+performance/
 data/raw/*.zip
+
+# Trained artifacts
 models/*.joblib
 models/*.pkl
