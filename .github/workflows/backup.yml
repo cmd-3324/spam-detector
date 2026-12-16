@@ -1,0 +1,37 @@
+name: Drive backup
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "5 4 * * 0"
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install google-api-python-client google-auth pyyaml
+
+      - name: Create config.yaml
+        env:
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+        run: |
+          cat > config.yaml <<EOF
+          googleDriveBackup:
+            GDRIVE_REFRESH_TOKEN: $GDRIVE_REFRESH_TOKEN
+            GDRIVE_CLIENT_ID: $GDRIVE_CLIENT_ID
+            GDRIVE_CLIENT_SECRET: $GDRIVE_CLIENT_SECRET
+          folders:
+            - src
+            - automation
+            - scripts
+          EOF
+
+      - run: python tests/backup.py

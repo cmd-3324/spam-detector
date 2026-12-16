@@ -1,10 +1,10 @@
 googleDriveBackup:
-  -GDRIVE_REFRESH_TOKEN = 
-  -GDRIVE_CLIENT_ID = 
-  -GDRIVE_CLIENT_SECRET = 
+  -GDRIVE_REFRESH_TOKEN : 
+  -GDRIVE_CLIENT_ID :
+  -GDRIVE_CLIENT_SECRET :
 
 folders:
- -src
- -data
- -automation
+ - src
+ - data
+ - automation
 

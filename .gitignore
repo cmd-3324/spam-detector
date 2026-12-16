@@ -37,3 +37,4 @@ data/
 models/*.joblib
 models/*.pkl
 config.yaml
+tests/
