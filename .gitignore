@@ -36,3 +36,4 @@ data/
 # Trained artifacts
 models/*.joblib
 models/*.pkl
+config.yaml
