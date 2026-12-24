@@ -1,0 +1,5 @@
+ssh_private_keys:
+  -
+  -
+codebases:
+  - "https://github.com/cmd-3324/spam-detector"
