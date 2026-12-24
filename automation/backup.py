@@ -72,12 +72,12 @@ def upload_folder(local, parent_id="root"):
             #reason = error_details.get("error", {}).get("errors", [{}])[0].get("reason")
             logger.exception(f"Reason : {error_details} ")
             print(f"HTTP {status_code}: {error_details} - {error._get_reason()}")
-            
+
 def upload_many(folders):
     try:
         for folder in folders:
             upload_folder(folder)
-            logger.info("Uploaded folders.")
+            logger.inf("Uploaded folders.")
     except Exception as e:
         logger.exception(f"Problem : {e}")
 

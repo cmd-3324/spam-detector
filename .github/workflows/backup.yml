@@ -34,4 +34,4 @@ jobs:
             - scripts
           EOF
 
-      - run: python tests/backup.py
+      - run: python automation/backup.py
